@@ -1,0 +1,260 @@
+/* ========================================================
+            Configuración Base
+   ======================================================== */
+
+html {
+    font-family: 'Montserrat', 'sans-serif'; /* Fuente principal del sitio */
+}
+
+* {
+    /* Reseteo de márgenes y espaciados por defecto del navegador */
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #354562;
+}
+
+/* ========================================================
+            Variables de Colores
+   ======================================================== */
+:root {
+    --fondo: #F9FAFB;
+    --fondo-secundario: #1A365D;
+    --sombra: #041731;
+    --sombra-blanca: #3a3b3b;
+    --texto-titulo: #111827;
+    --texto-subtitulo: #374151;
+    --texto-parrafo: #4B5563;
+    --texto-secundario: #9CA3AF;
+    --borde: #E5E7EB;
+}
+
+/* ========================================================
+            Encabezado Principal
+   ======================================================== */
+#titulo {
+    width: 100%;
+    height: 100px;
+    background-color: var(--fondo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--borde);
+    /* Redondeo exclusivo en las esquinas inferiores */
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    box-shadow: 0px 10px 10px var(--sombra);
+}
+
+#titulo h1 {
+    color: var(--texto-titulo);
+}
+
+/* ========================================================
+            Menú de Navegación
+   ======================================================== */
+#menuNav nav {
+    display: flex;
+    background-color: var(--fondo-secundario);
+    justify-content: center;
+    align-items: center;
+    height: 75px;
+    border: 1px solid var(--fondo-secundario);
+    border-radius: 40px;
+    box-shadow: 0px 10px 10px var(--sombra);
+    margin-top: 5px;
+}
+
+#menuNav img {
+    /* Dimensiones fijas para los íconos del menú */
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+#menuNav nav li {
+    list-style: none; /* Elimina los marcadores de lista */
+    background-color: var(--fondo);
+    border: 1px solid var(--borde);
+    display: inline-block;
+    height: 50px;
+    border-radius: 50px;
+}
+
+#menuNav nav li:hover {
+    box-shadow: 10px 10px 10px var(--sombra);
+    transition: ease 0.5s;
+}
+
+#menuNav nav li a {
+    /* Alineación central del ícono y el texto dentro del botón */
+    display: flex;
+    align-items: center;       
+    justify-content: center;   
+    height: 100%;              
+    gap: 8px; /* Separación entre el ícono y el texto */                 
+    padding: 0 15px;           
+    text-decoration: none; 
+    color: var(--texto-subtitulo);   
+}
+
+/* ========================================================
+            Contenedor Principal y Bloques de Noticias
+   ======================================================== */
+#contenido {
+    /* Distribución horizontal de los bloques */
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+    width: 100%;
+}
+
+main {
+    margin: 5px auto;
+    width: 100%;
+    background-color: var(--fondo-secundario);
+    display: flex;
+    justify-content: space-evenly;
+    border: 1px solid var(--fondo-secundario);
+    border-radius: 40px;
+    box-shadow: 0px 10px 10px var(--sombra);
+}
+
+/* Estilos compartidos para las tarjetas de noticias */
+#bloque1, #bloque2 {
+    background-color: var(--fondo);
+    width: 45%;
+    margin: 10px 0;
+    padding: 20px;
+    border: 1px solid var(--fondo);
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px var(--sombra);
+    
+    /* Transición suave para el efecto hover */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#bloque1:hover, #bloque2:hover {
+    /* Efecto de elevación al posicionar el cursor sobre la tarjeta */
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+#bloque1 img, #bloque2 img {
+    /* Adaptación de la imagen al ancho del contenedor */
+    width: 100%;
+    height: auto;
+    object-fit: cover; 
+    border-radius: 12px; 
+}
+
+/* ========================================================
+            Tipografía de los Bloques
+   ======================================================== */
+
+/* Categoría de la noticia */
+#bloque1 h3, #bloque2 h3 {
+    margin: 0 0 5px 0; 
+    font-size: 0.9rem; 
+    text-transform: uppercase; 
+    color: var(--color-acento); 
+}
+
+/* Título principal */
+#bloque1 h2, #bloque2 h2 {
+    margin: 0 0 8px 0; 
+    font-size: 1.4rem;
+    line-height: 1.2;  /* Ajuste del interlineado para mejorar la lectura */
+    color: var(--texto-titulo);
+}
+
+/* Fecha de publicación */
+#bloque1 small, #bloque2 small,
+#bloque1 .fecha, #bloque2 .fecha {
+    display: block; 
+    margin: 0 0 15px 0; /* Separación inferior respecto a la imagen */
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+}
+
+/* ========================================================
+            Barra Lateral (ASIDE)
+   ======================================================== */
+#columna {
+    background-color: var(--fondo);
+    border: 2px solid var(--borde);
+    margin-right: 15px;
+    margin-top: 10px;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-radius: 25px; 
+    box-shadow: 10px 10px 10px var(--sombra);
+}
+
+#columna .boton {
+    display: flex;
+    background-color: var(--fondo-secundario);
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    list-style: none;
+    border: 1px solid var(--fondo-secundario);
+    border-radius: 50px;
+    margin: 5px;
+}
+
+.boton img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+#columna .boton:hover {
+    box-shadow: 10px 10px 10px var(--sombra-blanca);
+    transition: ease 0.5s;
+}
+
+#columna .boton a {
+    display: flex;
+    align-items: center;       
+    justify-content: center;   
+    height: 100%;              
+    gap: 8px;                  
+    padding: 0 15px;           
+    text-decoration: none;  
+    color: var(--texto-secundario);
+}
+
+/* ========================================================
+            Pie de Página (FOOTER)
+   ======================================================== */
+footer {
+    display: flex;
+    flex-direction: column; /* Apila los elementos verticalmente (logos sobre el texto) */
+    width: 100%;
+    background-color: var(--fondo);
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    border: 1px solid var(--fondo-secundario);
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    margin-top: 10px;
+    /* Sombra proyectada hacia arriba */
+    box-shadow: 0px -5px 10px var(--sombra);
+} 
+
+footer img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+footer p {
+    margin-top: 15px; /* Espaciado entre los íconos de redes sociales y el texto */
+}

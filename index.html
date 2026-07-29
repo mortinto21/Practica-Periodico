@@ -1,0 +1,133 @@
+<!-- ========================================================
+         Metadatos e Información para el Navegador (SEO)
+         ======================================================== -->
+    <meta name="Autor" content="Adan Vargas">
+    <meta name="Descripcion" content="Practica sobre el uso de css">
+    <meta name="Palabras Clave" content="Practica, CSS, Periodico, Deportes, Sucesos">
+    <title>Periódico</title>
+
+    <!-- ========================================================
+         Tipografías, Favicon y Hoja de Estilos
+         ======================================================== -->
+    <!-- Carga optimizada de la fuente de Google (Montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Ícono de la pestaña del navegador (Favicon) -->
+    <link rel="icon" type="image/webp" href="Multimedia/Imgs/Logo Periodico.png">
+
+    <!-- Conexión al archivo principal de estilos -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    
+    <!-- ========================================================
+         ENCABEZADO DE LA PÁGINA
+         ======================================================== -->
+    <header>
+        <!-- Título principal o Logo del Periódico -->
+        <section id="titulo">
+            <h1>Periodico</h1>
+        </section>
+        
+        <!-- Barra de navegación principal con íconos -->
+        <section id="menuNav">
+            <nav>
+                <ul>
+                    <li><a href="#"><img class="imgNav" src="Multimedia/Icons/noticias.png" alt="IMG NACIONAL">Nacional</a> </li>
+                    <li><a href="#"><img class="imgNav" src="Multimedia/Icons/deporte.png" alt="IMG DEPORTES">Deportes</a> </li>
+                    <li><a href="#"><img class="imgNav" src="Multimedia/Icons/sucesos.png" alt="IMG SUCESOS">Sucesos</a> </li>
+                    <li><a href="#"><img class="imgNav" src="Multimedia/Icons/tecnologia.png" alt="IMG TECNOLOGIA">Tecnología</a> </li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+
+    <!-- ========================================================
+         CUERPO PRINCIPAL (Main)
+         ======================================================== -->
+    <main>
+        
+        <!-- Contenedor izquierdo: Tarjetas de las Noticias -->
+        <section id="contenido">
+            
+            <!-- Noticia 1: Sucesos -->
+            <article id="bloque1">
+                <header>
+                    <hgroup>
+                        <h3>Sucesos</h3>
+                        <h2>Temblor de esta tarde en Costa Rica</h2>
+                        <p>Publicado el 25/09/2021</p>
+                    </hgroup>
+                </header>
+                <!-- Imagen principal de la noticia -->
+                <figure>
+                    <img src="Multimedia/Imgs/imagen temblor.jpg" alt="Imagen Suceso">
+                    <figcaption>Temblor en CR</figcaption>
+                </figure>
+                <!-- Cuerpo de la noticia -->
+                <p class="info">Un temblor de magnitud 5,5 se registró este lunes a las 7: 44 p. m., el cual se percibió no solo en la zona sur de Costa Rica, sino también en la zona norte y hasta en Limón, en la costa del Caribe.</p>
+                <p class="info">El Observatorio Vulcanológico y Sismológico, de la Universidad Nacional, lo ubicó 24 km al suroeste de Espadilla sur, de Aguirre, Puntarenas. La Red Sismológica Nacional (RSN), de la Universidad de Costa Rica, lo ubicó 21 km al sur de Quepos.</p>
+                <p class="comentarios">Comentarios (0)</p>
+            </article>
+
+            <!-- Noticia 2: Deportes -->
+            <article id="bloque2">
+                <header>
+                    <hgroup>
+                        <h3>Deportes</h3>
+                        <h2>Bayern Munich ganador de la Champions League</h2>
+                        <p>Publicado el 25/09/2021</p>
+                    </hgroup>
+                </header>
+                <!-- Imagen principal de la noticia -->
+                <figure>
+                    <img src="Multimedia/Imgs/Bayern.jpg" alt="Imagen Deportes">
+                    <figcaption>Bayern Munich</figcaption>
+                </figure>
+                <!-- Cuerpo de la noticia -->
+                <p class="info">El Bayern Múnich alzó la sexta Champions League de su historia tras imponerse por 1 a 0 al Paris Saint-Germain en una final histórica por la fecha y la ausencia de público en las gradas debido a la crisis del coronavirus. El equipo bávaro derrotó al francés en una final que no brilló por una gran cantidad de goles, pero en la que los dos equipos tuvieron ocasiones para llevarse el partido.</p>
+                <p class="info">El Estadio da Luz de Lisboa lucía un aspecto poco habitual para lo que se espera de una final de la máxima competición europea de clubes, al no haber aficiones de ninguno de los dos equipos en las gradas. Un ambiente más frío de lo habitual que no impidió que los nervios y la tensión se apoderasen de los futbolistas durante los primeros minutos.</p>
+                <p class="comentarios">Comentarios (0)</p>
+            </article>
+            
+        </section>
+
+        <!-- Contenedor derecho: Barra Lateral (Aside) -->
+        <section id="columna">
+            <aside>
+                <!-- Sección de noticia destacada o imagen publicitaria -->
+                <h2>Temas Relacionados</h2>
+                <figure>
+                    <img src="Multimedia/Imgs/lebron.jpg" alt="Imagen Relacionada">
+                </figure>
+                <figcaption>Baloncesto</figcaption>
+                
+                <!-- Menú secundario lateral -->
+                <div class="boton"><a href="#"><img class="imgNav" src="Multimedia/Icons/noticias.png" alt="IMG NACIONAL">Nacional</a></div>
+                <div class="boton"><a href="#"><img class="imgNav" src="Multimedia/Icons/deporte.png" alt="IMG DEPORTES">Deportes</a></div>
+                <div class="boton"><a href="#"><img class="imgNav" src="Multimedia/Icons/sucesos.png" alt="IMG SUCESOS">Sucesos</a></div>
+                <div class="boton"><a href="#"><img class="imgNav" src="Multimedia/Icons/tecnologia.png" alt="IMG TECNOLOGIA">Tecnología</a></div>
+            </aside>
+        </section>
+        
+    </main>
+
+    <!-- ========================================================
+         PIE DE PÁGINA (Footer)
+         ======================================================== -->
+    <footer>
+        <!-- Enlaces a redes sociales -->
+        <section>
+            <img src="Multimedia/Icons/facebook.png" alt="Logo Facebook">
+            <img src="Multimedia/Icons/instagram.png" alt="Logo Instagram">
+            <img src="Multimedia/Icons/X.png" alt="Logo X">
+            <img src="Multimedia/Icons/youtube.png" alt="Logo YouTube">
+        </section>
+        <!-- Derechos de autor y créditos -->
+        <p>&reg;Página Creada por Adan Vargas Sánchez</p>
+    </footer>
+    
+</body>
+</html>
